@@ -1,0 +1,17 @@
+{"q": "Which bench identifies bacteria from a 16S rRNA sequence?", "source": "koshika-readme.md", "section": "Benches", "contains": ["Microbe ID"]}
+{"q": "How do I put Koshika online for free?", "source": "koshika-readme.md", "section": "Deploy on Vercel", "contains": ["Vercel"]}
+{"q": "Which region should the Supabase project be created in?", "source": "koshika-readme.md", "section": "Turn on accounts", "contains": ["Mumbai"]}
+{"q": "What does the word koshika mean?", "source": "koshika-readme.md", "section": "India's Dry Laboratory", "contains": ["cell"]}
+{"q": "How do I change the cache tag safely?", "source": "koshika-readme.md", "section": "Changing it", "contains": ["bump.sh"]}
+{"q": "How should I cite Koshika in a report?", "source": "koshika-readme.md", "section": "Citing", "contains": ["Zenodo", "10.5281"]}
+{"q": "Which crops will be added when Ensembl Plants has them?", "source": "koshika-readme.md", "section": "Roadmap", "contains": ["Chickpea", "millet"]}
+{"q": "Are the sequences I paste sent to a server?", "source": "koshika-readme.md", "section": "Design notes", "contains": ["browser", "uploaded"]}
+{"q": "Who reviewed the way methods are cited?", "source": "koshika-readme.md", "section": "Credits", "contains": ["Killivalavan"]}
+{"q": "Which libraries are bundled in the vendor folder?", "source": "koshika-readme.md", "section": "Project layout", "contains": ["3Dmol"]}
+{"q": "How long is a provider skipped after its circuit breaker opens?", "source": "sarathi-readme.md", "section": "What it does", "contains": ["30"]}
+{"q": "Which port is Grafana on when the whole stack runs in Docker?", "source": "sarathi-readme.md", "section": "The whole stack", "contains": ["3000"]}
+{"q": "Which response header says which provider answered?", "source": "sarathi-readme.md", "section": "API", "contains": ["x-sarathi-target"]}
+{"q": "How can I try the gateway without any API keys?", "source": "sarathi-readme.md", "section": "Try it in a minute", "contains": ["mock", "demo"]}
+{"q": "How much does a Koshika premium subscription cost per month?", "unanswerable": true}
+{"q": "Who won the cricket world cup final?", "unanswerable": true}
+{"q": "What is a good recipe for sourdough bread?", "unanswerable": true}
